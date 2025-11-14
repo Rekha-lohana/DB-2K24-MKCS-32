@@ -1,0 +1,94 @@
+
+<html>
+<head>
+<title>Register</title>
+
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: Arial, sans-serif;
+        background: linear-gradient(-45deg, #ff9ce3, #5ab6ff, #ffb3e6, #6dc3ff);
+        background-size: 400% 400%;
+        animation: gradient 7s ease infinite;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    @keyframes gradient {
+        0% { background-position: 0% 50%; }
+        50% { background-position: 100% 50%; }
+        100% { background-position: 0% 50%; }
+    }
+
+    .form-box {
+        background: white;
+        padding: 25px 40px;
+        border-radius: 12px;
+        width: 320px;
+        box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+        animation: fadeInUp 0.8s ease;
+    }
+
+    @keyframes fadeInUp {
+        from { transform: translateY(40px); opacity: 0; }
+        to { transform: translateY(0); opacity: 1; }
+    }
+
+    .form-box h2 {
+        text-align: center;
+        margin-bottom: 20px;
+        color: #333;
+    }
+
+    input {
+        width: 100%;
+        padding: 12px;
+        margin: 8px 0;
+        border-radius: 8px;
+        border: 1px solid #aaa;
+        font-size: 16px;
+    }
+
+    input:focus {
+        outline: none;
+        border-color: #5ab6ff;
+        box-shadow: 0 0 5px #5ab6ff;
+    }
+
+    button {
+        width: 100%;
+        background: #ff57c2;
+        border: none;
+        padding: 12px;
+        color: white;
+        font-size: 16px;
+        border-radius: 8px;
+        cursor: pointer;
+        margin-top: 10px;
+        transition: .3s;
+    }
+
+    button:hover {
+        background: #ff2ea7;
+        transform: scale(1.05);
+    }
+</style>
+
+</head>
+<body>
+
+<div class="form-box">
+    <h2>Add User</h2>
+
+    <form action="save.php" method="POST">
+        <input type="text" name="username" placeholder="Enter Username" required>
+        <input type="password" name="password" placeholder="Enter Password" required>
+        <button type="submit">Save</button>
+    </form>
+</div>
+
+</body>
+</html>
